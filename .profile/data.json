@@ -1,21 +1,17 @@
 {
- "key": "c1eaf2b9",
+ "key": "f7420f7a",
  "stars": 28,
- "contributions": 40,
- "repos": 9,
+ "contributions": 22,
+ "repos": 7,
  "followers": 17,
  "languages": [
   [
    "TypeScript",
-   641381
+   393668
   ],
   [
    "Python",
    261113
-  ],
-  [
-   "JavaScript",
-   77654
   ],
   [
    "Lua",
@@ -27,11 +23,11 @@
   ],
   [
    "CSS",
-   15161
+   8177
   ],
   [
-   "HTML",
-   943
+   "JavaScript",
+   68
   ]
  ],
  "days": [
@@ -145,7 +141,7 @@
  ],
  "streak": {
   "current": 0,
-  "longest": 3
+  "longest": 1
  },
  "pins": [
   {
@@ -163,15 +159,6 @@
    "text": "Complete ALL Discord QUEST for YOU",
    "fork": false,
    "stars": 3,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "maft",
-   "url": "https://github.com/Kitosium/maft",
-   "text": "MAFT is a MATH formula LIBRARY",
-   "fork": false,
-   "stars": 0,
    "language": "TypeScript",
    "topics": []
   },
@@ -238,24 +225,6 @@
    "fork": false,
    "stars": 0,
    "language": "Lua",
-   "topics": []
-  },
-  {
-   "name": "kjs",
-   "url": "https://github.com/Kitosium/kjs",
-   "text": "What if...?",
-   "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "maft",
-   "url": "https://github.com/Kitosium/maft",
-   "text": "MAFT is a MATH formula LIBRARY",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
    "topics": []
   },
   {
