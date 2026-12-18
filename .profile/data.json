@@ -1,10 +1,14 @@
 {
- "key": "f7420f7a",
+ "key": "92ebf11",
  "stars": 28,
- "contributions": 22,
+ "contributions": 24,
  "repos": 7,
  "followers": 17,
  "languages": [
+  [
+   "Rust",
+   650832
+  ],
   [
    "TypeScript",
    393668
@@ -16,10 +20,6 @@
   [
    "Lua",
    72681
-  ],
-  [
-   "Rust",
-   28145
   ],
   [
    "CSS",
@@ -132,7 +132,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 18,
     "today": true
    },
@@ -140,7 +140,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 1
  },
  "pins": [
@@ -154,20 +154,20 @@
    "topics": []
   },
   {
-   "name": "lazy-quest",
-   "url": "https://github.com/Kitosium/lazy-quest",
-   "text": "Complete ALL Discord QUEST for YOU",
-   "fork": false,
-   "stars": 3,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
    "name": "splyric",
    "url": "https://github.com/Kitosium/splyric",
    "text": "A CLI app to display LYRICS for the CURRENTLY PLAYING song on SPOTIFY",
    "fork": false,
    "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "lazy-quest",
+   "url": "https://github.com/Kitosium/lazy-quest",
+   "text": "Complete ALL Discord QUEST for YOU",
+   "fork": false,
+   "stars": 3,
    "language": "TypeScript",
    "topics": []
   }
