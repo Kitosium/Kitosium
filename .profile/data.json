@@ -1,8 +1,8 @@
 {
- "key": "68d2937e",
+ "key": "281ed32d",
  "stars": 28,
- "contributions": 25,
- "repos": 8,
+ "contributions": 24,
+ "repos": 7,
  "followers": 17,
  "languages": [
   [
@@ -132,7 +132,7 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 0,
     "day": 25,
     "today": false
    },
@@ -144,7 +144,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 1
  },
  "pins": [
@@ -211,15 +211,6 @@
    "fork": false,
    "stars": 3,
    "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "andromarchy",
-   "url": "https://github.com/Kitosium/andromarchy",
-   "text": "Omarchy (Arch Linux + Hyprland) on Android as one app: no root, no proot",
-   "fork": true,
-   "stars": 0,
-   "language": "Java",
    "topics": []
   },
   {
